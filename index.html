@@ -1054,7 +1054,7 @@ button.file-compare-head { cursor: pointer; }
 }
 
 [lang|="ar"], [lang|="fa"], [lang|="ur"] { --file-tracking: 0; letter-spacing: 0; }
-</style><style>html, body { margin: 0; } html { background: #0c0a09; } body { width: 100%; max-width: 860px; margin: 0 auto; }</style><style>
+</style><style>html, body { margin: 0; } html { background: #0c0a09; } body { width: 100%; }</style><style>
 html, body, #root { margin: 0; min-height: 100%; }
 html { background: #0c0a09; }
 body { background: #0c0a09; }
@@ -1302,6 +1302,10 @@ html .file-card .file-bullets li::marker { color: var(--sw-gold); }
 @media (prefers-reduced-motion: reduce) {
     .sw-tab::after, .sw-tab, .sw-contact a, .sw-arrow, .sw-icon, .sw-footer-links a { transition: none; }
 }
+
+/* Wide screens: the column keeps its own max width and sits centred; narrow screens fill edge to edge. */
+html body { width: 100%; max-width: none; margin: 0; }
+html body > .file-card { margin-inline: auto; }
 </style>
 <script>
 document.documentElement.dataset.motion = 'on';
